@@ -512,12 +512,6 @@ export default {
         return errorResponse('존재하지 않는 관리자 API 경로입니다.', 404);
       }
 
-      // /admin clean URL -> serve public/admin.html
-      if (pathname === '/admin' || pathname === '/admin/') {
-        const adminUrl = new URL('/admin.html', url.origin);
-        return env.ASSETS.fetch(new Request(adminUrl.toString(), request));
-      }
-
       return env.ASSETS.fetch(request);
     } catch (err) {
       return errorResponse(`서버 내부 오류: ${err.message}`, 500);
