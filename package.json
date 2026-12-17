@@ -1,5 +1,5 @@
 {
-  "name": "aegisfarm-kr",
+  "name": "aegisfarm-kr-butzuention",
   "version": "1.0.0",
   "description": "AegisFarm KR — 가축위생방역지원본부 전국 시군별 한우·육우 사육규모 기반 구제역·럼피스킨병 살처분·백신 소요량 자동 계산 및 방역 BI 플랫폼",
   "private": true,

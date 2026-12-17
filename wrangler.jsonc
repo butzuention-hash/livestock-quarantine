@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "aegisfarm-kr",
+  "name": "aegisfarm-kr-butzuention",
   "main": "src/index.js",
   "compatibility_date": "2025-04-01",
   "assets": {
@@ -15,7 +15,7 @@
     {
       "binding": "DB",
       "database_name": "livestock-db",
-      "database_id": "00000000-0000-0000-0000-000000000000"
+      "database_id": "1005975c-6a9b-47e2-969c-f88ae5a9516e"
     }
   ]
 }
